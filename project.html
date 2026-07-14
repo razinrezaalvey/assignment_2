@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The Nightcap Ledger</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="project.css">
+</head>
+<body>
+
+<div class="masthead">
+  <div class="eyebrow">The Nightcap Ledger</div>
+  <h1>Pour something worth<br>writing down.</h1>
+  <div class="sub">Search the world's drinks by name, keep a running tab of your favorites, and flip any card for the full recipe.</div>
+  <div class="search-row">
+    <input id="searchInput" type="text" placeholder="Search a drink, e.g. margarita, mojito..." autocomplete="off">
+    <button id="searchBtn">Search</button>
+  </div>
+  <div class="today-tag" id="todayTag">Loading today's pour&hellip;</div>
+</div>
+
+<div class="layout">
+  <div class="menucol">
+    <div class="section-label" id="menuLabel">Today's Picks</div>
+    <div id="resultsArea"><div class="spinner"></div></div>
+  </div>
+
+  <div class="groupcol">
+    <div class="coaster">
+      <div class="coaster-head">
+        <div class="coaster-title">Your Tab</div>
+        <div class="count-badge" id="countBadge">0/7</div>
+      </div>
+      <div class="coaster-sub">Add up to 7 drinks to your tab.</div>
+      <div class="tab-list" id="tabList">
+        <div class="tab-empty">Your tab is empty — add a drink to start.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="overlay">
+  <div class="modal">
+    <div class="modal-wrap">
+      <button class="modal-close" id="modalClose">&times;</button>
+      <img class="modal-hero" id="modalImg" src="" alt="">
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="project.js"></script>
+</body>
+</html>
